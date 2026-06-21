@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>你适合生孩子吗？</title>
+    <link rel="stylesheet" href="styles.css?v=20260621-risk" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="intro-panel" aria-labelledby="app-title">
+        <h1 id="app-title">你适合生孩子吗？</h1>
+        <div class="status-strip" aria-label="评估维度">
+          <span>收入</span>
+          <span>储备</span>
+          <span>性格</span>
+          <span>兴趣</span>
+          <span>教育</span>
+          <span>风险</span>
+          <span>时间</span>
+          <span>支持</span>
+        </div>
+      </section>
+
+      <section class="quiz-panel" aria-live="polite">
+        <div id="quiz-view">
+          <div class="quiz-topline">
+            <span id="question-count">第 1 题 / 19 题</span>
+            <span id="dimension-label">日常收支</span>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+
+          <h2 id="question-title"></h2>
+          <p id="question-helper"></p>
+          <div id="options" class="options-list"></div>
+
+          <div class="quiz-actions">
+            <button id="back-button" class="ghost-button" type="button" disabled>上一步</button>
+            <button id="restart-button" class="ghost-button" type="button">重新开始</button>
+          </div>
+        </div>
+
+        <div id="result-view" class="result-view" hidden>
+          <div class="result-header">
+            <span class="result-kicker">综合评分</span>
+            <div class="score-ring" aria-label="综合评分">
+              <span id="score-number">0</span>
+              <small>分</small>
+            </div>
+            <h2 id="result-title"></h2>
+            <p id="result-summary"></p>
+          </div>
+
+          <div class="factor-grid" id="factor-grid" aria-label="维度得分"></div>
+
+          <div class="advice-box">
+            <h3>下一步建议</h3>
+            <ul id="advice-list"></ul>
+          </div>
+
+          <button id="again-button" class="primary-button" type="button">再测一次</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js?v=20260621-risk"></script>
+  </body>
+</html>
